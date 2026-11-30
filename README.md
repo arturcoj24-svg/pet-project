@@ -44,4 +44,4 @@ todo-app/
 
 Рабочая версия проекта:
 
-[Добавить ссылку после публикации]
+https://arturcoj24-svg.github.io/pet-project/
