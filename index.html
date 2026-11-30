@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Список задач</title>
+
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+  
+  <header class="site-header">
+  <span class="logo">Arasaka</span>
+  <span class="tagline">Планируй задачи, следи за дедлайнами, делись с друзьями</span>
+</header>
+
+  <main class="container">
+
+    <h1>Мои задачи</h1>
+
+    <form class="task-form" id="taskForm">
+      <input
+        type="text"
+        id="taskInput"
+        placeholder="Введите задачу..."
+        autocomplete="off"
+      >
+
+      <input type="datetime-local" id="deadlineInput" title="Дедлайн">
+
+      <button type="submit">
+        Добавить
+      </button>
+    </form>
+
+    <div class="filters">
+      <button class="filter-button active" data-filter="all">
+        Все
+      </button>
+
+      <button class="filter-button" data-filter="active">
+        Активные
+      </button>
+
+      <button class="filter-button" data-filter="today">
+        Сегодня
+      </button>
+
+      <button class="filter-button" data-filter="overdue">
+        Просроченные
+      </button>
+
+      <button class="filter-button" data-filter="completed">
+        Выполненные
+      </button>
+
+      <button class="filter-button" data-filter="shared">
+        От друзей
+      </button>
+    </div>
+
+    <ul id="taskList" class="task-list"></ul>
+
+    <div class="task-info">
+      Осталось задач:
+      <span id="taskCount">0</span>
+    </div>
+
+  </main>
+  <footer class="site-footer">
+  <p>
+    Простое приложение для управления задачами: дедлайны, редактирование
+    и отправка задач друзьям. Данные хранятся в вашем браузере.Спасибо за дополнительные фичи
+  </p>
+  <p>
+    Связаться со мной:
+    <a href="mailto:arturcoj24@gmail.com">arturcoj24@gmail.com</a>
+    ·
+    <a href="https://github.com/arturcoj24-svg" target="_blank" rel="noopener">GitHub</a>
+  </p>
+  <p class="copyright">© 2026 Артур</p>
+</footer>
+
+  <script type="module" src="./js/main.js"></script>
+
+</body>
+</html>
