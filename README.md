@@ -24,16 +24,10 @@
 - ES Modules
 - localStorage
 
-## Запуск
-
-Для запуска проекта необходимо открыть `index.html` через локальный веб-сервер.
-
-Например, проект можно запустить с помощью расширения Live Server в Visual Studio Code.
-
 ## Структура проекта
 
 ```text
-todo-app/
+
 ├── index.html
 ├── README.md
 ├── css/
